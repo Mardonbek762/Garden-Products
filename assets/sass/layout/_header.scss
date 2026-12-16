@@ -1,0 +1,33 @@
+.header {
+    padding: 30px 0;
+    position: absolute;
+    width: 100%;
+    border: 1px solid $linght-grey;
+    background-color: $white;
+    &__nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        &__item {
+            display: flex;
+            gap: 32px;
+            .item__list {
+                &__link {
+                    transition: $tr;
+                    @include header($black, 500);
+                    &:hover {
+                        color: $green;
+                    }
+                }
+            }
+        }
+        &__btn {
+            font-size: 40px;
+            background: none;
+            transition: $tr;
+            &:hover{
+                color: $green;
+            }
+        }
+    }
+}

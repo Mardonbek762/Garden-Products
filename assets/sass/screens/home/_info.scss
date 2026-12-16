@@ -1,0 +1,51 @@
+.info {
+    padding: 100px 0;
+    &__content {
+        padding: 32px 32px 0 32px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background: $gradient;
+        border-radius: 10px;
+        &__title {
+            @include content($white, 700);
+        }
+        &__wrap {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            .wrap__img {
+                max-width: 748px;
+                flex: 1;
+            }
+            .wrap__info {
+                display: flex;
+                flex-direction: column;
+                gap: 16px;
+                input {
+                    padding: 16px 32px;
+                    border-radius: 10px;
+                    border: 1px solid $white;
+                    background-color: transparent;
+                    width: 450px;
+                    @include header($black, 500);
+
+                    &::placeholder {
+                        @include header($white, 500);
+                    }
+                }
+                &__btn {
+                    padding: 16px 32px;
+                    border-radius: 10px;
+                    border: 1px solid $white;
+                    transition: $tr;
+                    @include header($black, 500);
+                    &:hover {
+                        background-color: transparent;
+                        color: $white;
+                    }
+                }
+            }
+        }
+    }
+}

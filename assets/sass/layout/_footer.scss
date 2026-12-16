@@ -1,0 +1,44 @@
+.footer {
+    padding: 100px 0;
+    &__nav {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+        &__title {
+            @include content($black, 700);
+        }
+        &__wrap {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            .wrap__desc {
+                display: flex;
+                flex-direction: column;
+                gap: 16px;
+                background-color: $linght-grey;
+                padding: 32px;
+                border-radius: 10px;
+                &:nth-child(1) {
+                    min-width: 1000px
+                }
+                &:nth-child(2) {
+                    min-width: 330px
+                }
+                &__text {
+                    @include subtitle($grey, 500);
+                }
+                &__title {
+                    @include text($black, 600);
+                }
+                i{
+                    @include text($black, 600);
+
+                }
+            }
+        }
+        &__iframe{
+            height: 360px;
+            border-radius: 10px;
+        }
+    }
+}

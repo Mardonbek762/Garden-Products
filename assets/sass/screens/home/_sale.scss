@@ -1,0 +1,61 @@
+.sale {
+    padding: 100px 0;
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        &__title {
+            @include content($black, 700);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            &::before {
+                content: '';
+                position: absolute;
+                width: 80%;
+                left: 170px;
+                height: 2px;
+                background-color: $linght-grey;
+            }
+            span {
+                @include subtitle($grey, 400);
+                padding: 8px 16px;
+                border: 1px solid $linght-grey;
+                border-radius: 5px;
+            }
+        }
+        .swiper {
+            width: 100%;
+            height: 100%;
+        }
+
+        .swiper-slide {
+            text-align: center;
+            font-size: 18px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            .wrap {
+                display: flex;
+                justify-content: flex-end;
+                align-items: flex-end;
+                gap: 20px;
+                p {
+                    @include subtitle($grey, 400);
+                    text-decoration: line-through;
+                }
+            }
+        }
+
+        .swiper-slide img {
+            border-radius: 10px;
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+}

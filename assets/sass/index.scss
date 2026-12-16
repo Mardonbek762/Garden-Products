@@ -1,0 +1,12 @@
+@import './ui/veriables';
+@import './ui/mixin';
+@import './global';
+
+@import './layout/header';
+
+@import './screens/home/intro';
+@import './screens/home/categories';
+@import './screens/home/info';
+@import './screens/home/sale';
+
+@import './layout/footer';
